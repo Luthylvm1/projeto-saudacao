@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  width: 100vw;
+  height: 100vh;
+}
+
+.fundo {
+  background-image: url(./img/fundo.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.container {
+ background-color:#282832;
+ width: 400px;
+ display: flex;
+ flex-direction: column;
+ padding: 40px 30px;
+ border-radius: 10px; 
+ border-top: 3px solid #8a2bdf;
+ box-shadow: 15px 11px 14px -2px rgba(0,0,0,0.27);
+-webkit-box-shadow: 15px 11px 14px -2px rgba(0,0,0,0.27);
+-moz-box-shadow: 15px 11px 14px -2px rgba(0,0,0,0.27);
+}
+
+.container h1 {
+  text-align: center;
+  font-family: monospace;
+  font-weight: 600;
+  color:aliceblue;
+  font-size: 28px; 
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: -1px;
+ 
+}
+
+.nome {
+  width: 100%;
+  padding: 10px 10px;
+  margin: 20px 0 20px 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  background-color: #141419;
+  color: aliceblue;
+}
+
+.periodo {
+  background-color: #141419;
+  color: aliceblue;
+  border: none;
+  height: 25px;
+  border-radius: 5px;
+  padding-left: 9px; 
+}
+
+.saudacao {
+  background-color:aliceblue;
+  width: 100%; 
+  max-width: 500px;
+  height: auto;
+  padding: 8px 18px;
+  margin-top: 20px;
+  border-radius: 5px;  
+  box-sizing: border-box;
+  font-family: "Fira Code", monospace;
+  font-size: 14px;
+  font-weight: 500;
+  color:#8a2bdf;
+  text-align: center;
+  display: none;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  color:#ccff00;
+  font-family: "Fira Code", monospace;
+  font-size: 10px;
+}
+
+.btnSaudacao {
+  width: 100%;
+  padding: 10px 10px;
+  margin: 20px 0 0 0;
+  border-radius: 5px;
+  border: none;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  background-color: #8a2bdf;
+  color: aliceblue;
+  cursor: pointer;
+  transition: .3s ease;
+  font-size: 16px;
+}
+
+.btnSaudacao:hover {
+  background-color: #8b2bdf8a;
+}
+
+.limpar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.btn {
+  width: 40%;
+  font-size: 10px;
+  background-color:aliceblue;
+  color:  #8a2bdf;  
+  border-radius: 30px; 
+  padding: 10px 10px;
+  border: none;
+  margin-top: 20px;
+  transition: ease .3s;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  display: none;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  
+}
+
+.fundo.manha {
+  background-image: url(./img/manha.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+
+
+.fundo.tarde {  
+  background-image: url(./img/tarde.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+
+.fundo.noite {
+  background-image: url(./img/noite.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  height: 100vh;
+  margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  .container h1 {
+  font-size: 26px;
+ }
+
+ .btn {
+    padding: 8px 8px;
+    font-size: 10px;
+ }
+
+ .saudacao {
+  font-size: 12px;
+}
+
+.btnSaudacao {
+  font-size: 14px;
+}
+
+
+  .fundo {
+  padding: 40px;
+  background-image: url(./img/fundo-mobile.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+ } 
+
+ .fundo.manha {
+  background-image: url(./img/manha.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+
+.fundo.tarde {  
+  background-image: url(./img/tarde.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+}
+
+ .fundo.noite {
+
+  background-image: url(./img/noite.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+ }
+ 
+
+}
+
